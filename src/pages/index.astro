@@ -242,7 +242,7 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 		width: 700px;
 		height: 700px;
 		border-radius: 50%;
-		background: radial-gradient(circle, rgba(168, 85, 247, 0.13) 0%, transparent 70%);
+		background: radial-gradient(circle, rgba(99, 179, 237, 0.08) 0%, transparent 70%);
 		top: -200px;
 		left: -350px;
 		pointer-events: none;
@@ -253,7 +253,7 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 		width: 500px;
 		height: 500px;
 		border-radius: 50%;
-		background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+		background: radial-gradient(circle, rgba(99, 179, 237, 0.05) 0%, transparent 70%);
 		top: 60px;
 		left: 280px;
 		pointer-events: none;
@@ -341,7 +341,7 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 
 	.btn-primary:hover {
 		transform: translateY(-2px);
-		box-shadow: 0 8px 24px rgba(168, 85, 247, 0.35);
+		box-shadow: 0 8px 24px rgba(99, 179, 237, 0.35);
 		opacity: 0.92;
 		color: #ffffff;
 	}
@@ -359,7 +359,7 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 			linear-gradient(var(--c-bg), var(--c-bg)) padding-box,
 			var(--gradient-brand) border-box;
 		border: 1.5px solid transparent;
-		color: #a855f7;
+		color: var(--c-link);
 		font-weight: 700;
 		font-size: 0.9rem;
 		border-radius: 8px;
@@ -369,8 +369,8 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 
 	.btn-secondary:hover {
 		transform: translateY(-2px);
-		box-shadow: 0 6px 18px rgba(168, 85, 247, 0.2);
-		color: #c084fc;
+		box-shadow: 0 6px 18px rgba(99, 179, 237, 0.2);
+		color: var(--c-link-hover);
 	}
 
 	.btn-secondary:active {
@@ -393,21 +393,21 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 	}
 
 	.service-card:hover {
-		border-color: rgba(168, 85, 247, 0.4);
+		border-color: rgba(99, 179, 237, 0.4);
 		transform: translateY(-2px);
-		box-shadow: 0 8px 24px rgba(168, 85, 247, 0.08);
+		box-shadow: 0 8px 24px rgba(99, 179, 237, 0.08);
 	}
 
 	.service-icon {
 		width: 40px;
 		height: 40px;
 		border-radius: 10px;
-		background: rgba(168, 85, 247, 0.1);
-		border: 1px solid rgba(168, 85, 247, 0.2);
+		background: rgba(99, 179, 237, 0.1);
+		border: 1px solid rgba(99, 179, 237, 0.2);
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		color: #a855f7;
+		color: var(--c-link);
 		margin-bottom: 1rem;
 	}
 
@@ -448,13 +448,13 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 	}
 
 	.post-card:hover {
-		border-color: rgba(168, 85, 247, 0.4);
+		border-color: rgba(99, 179, 237, 0.4);
 		transform: translateY(-2px);
-		box-shadow: 0 8px 24px rgba(168, 85, 247, 0.08);
+		box-shadow: 0 8px 24px rgba(99, 179, 237, 0.08);
 	}
 
 	.post-card:hover .post-title {
-		color: #c084fc;
+		color: var(--c-link-hover);
 	}
 
 	.post-card-body {
@@ -493,14 +493,14 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 		gap: 0.4rem;
 		font-size: 0.875rem;
 		font-weight: 700;
-		color: #a855f7;
+		color: var(--c-link);
 		text-decoration: none;
 		transition: gap 150ms ease, color 150ms ease;
 	}
 
 	.all-posts-link:hover {
 		gap: 0.6rem;
-		color: #c084fc;
+		color: var(--c-link-hover);
 	}
 
 	/* ── CONTACT ── */
@@ -527,17 +527,17 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 	}
 
 	.contact-card:hover {
-		border-color: rgba(168, 85, 247, 0.4);
+		border-color: rgba(99, 179, 237, 0.4);
 		transform: translateY(-2px);
 	}
 
 	.contact-card svg {
-		color: #a855f7;
+		color: var(--c-link);
 		flex-shrink: 0;
 	}
 
 	.contact-card:hover svg {
-		color: #c084fc;
+		color: var(--c-link-hover);
 	}
 
 	.contact-label {
@@ -558,7 +558,7 @@ const stack = ['React', 'TypeScript', 'Django', 'React Native', 'AWS', 'PostgreS
 	}
 
 	.contact-card:hover .contact-value {
-		color: #c084fc;
+		color: var(--c-link-hover);
 	}
 
 	/* ── RESPONSIVE ── */

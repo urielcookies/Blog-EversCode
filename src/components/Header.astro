@@ -92,7 +92,7 @@ import HeaderLink from './HeaderLink.astro';
 	}
 
 	.brand {
-		background: linear-gradient(135deg, #c084fc 0%, #60a5fa 100%);
+		background: var(--c-link);
 		-webkit-background-clip: text;
 		-webkit-text-fill-color: transparent;
 		background-clip: text;
@@ -129,7 +129,7 @@ import HeaderLink from './HeaderLink.astro';
 
 	nav :global(a.active) {
 		color: var(--c-heading);
-		background-color: rgba(168, 85, 247, 0.1);
+		background-color: rgba(99, 179, 237, 0.1);
 	}
 
 	nav :global(a.active)::after {
@@ -140,7 +140,7 @@ import HeaderLink from './HeaderLink.astro';
 		transform: translateX(-50%);
 		width: 60%;
 		height: 2px;
-		background: linear-gradient(90deg, #a855f7, #3b82f6);
+		background: var(--c-link);
 		border-radius: 9999px;
 	}
 
@@ -207,8 +207,8 @@ import HeaderLink from './HeaderLink.astro';
 	}
 
 	.social-link:hover {
-		color: #c084fc;
-		background-color: rgba(168, 85, 247, 0.1);
+		color: var(--c-link);
+		background-color: rgba(99, 179, 237, 0.1);
 	}
 
 	.social-link:hover svg {
